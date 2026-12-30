@@ -10,7 +10,7 @@ from PySide6.QtCore import QSize, Qt
 from enum import Enum
 from math import floor; 
 
-from src.Solver import Board, solveBoard
+from sudoku_solver.Solver import Board, solveBoard
 
 
 class Vector2:

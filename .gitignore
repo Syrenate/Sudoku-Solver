@@ -1,4 +1,9 @@
-/.venv/
-/.vscode/
-**/__pycache__
-**/*.pyc
+# Virtual environments
+venv/
+.venv/
+
+# Build & packaging artifacts
+dist/
+build/
+*.egg-info/
+__pycache__/

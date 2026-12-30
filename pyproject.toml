@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Sudoku-Solver"
+version = "0.1.0"
+description = "A small program to solve a sudoku puzzle."
+dependencies = [
+    "PySide6",
+]
+requires-python = ">= 3.14"
+
+[project.gui-scripts]
+sudoku-solver = "sudoku_solver.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
