@@ -6,9 +6,20 @@ This is my implementation of a Sudoku puzzle solver, with preset puzzles and cus
 </p>
 
 ## Instructions
-Requires latest python release [`≥ 3.14.4`] and the [pyside6](https://wiki.qt.io/Qt_for_Python) framework for the GUI.
+If you have [uv](https://astral.sh) installed, the project may be run directly from GitHub via the following: 
+```bash
+uvx --from git+[https://github.com](https://github.com/Syrenate/Sudoku-Solver) sudoku-solver
+```
 
-Run `main.py` in the terminal, it will open a separate Qt window. Click to select a tile, enter a number to change the value, and press backspace to remove a value. Then press solve!
+Alternatively, to build from source, clone the repository and initialize a python virtual environment and run from there.
+```bash
+git clone https://github.com/Syrenate/Sudoku-Solver
+cd Sudoku-Solver
+python3 -m venv .venv
+source .venv/bin/activate
+pip install .
+```
+The program may then be run by running ```sudoku-solver```.
 
 
 ## To-do
