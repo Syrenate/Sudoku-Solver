@@ -8,7 +8,7 @@ This is my implementation of a Sudoku puzzle solver, with preset puzzles and cus
 ## Instructions
 If you have [uv](https://astral.sh) installed, the project may be run directly from GitHub via the following: 
 ```bash
-uvx --from git+[https://github.com](https://github.com/Syrenate/Sudoku-Solver) sudoku-solver
+uvx --from git+https://github.com/Syrenate/Sudoku-Solver sudoku-solver
 ```
 
 Alternatively, to build from source, clone the repository and initialize a python virtual environment and run from there.
