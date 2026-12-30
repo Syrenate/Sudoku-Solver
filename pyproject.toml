@@ -16,3 +16,6 @@ sudoku-solver = "sudoku_solver.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+ 
+[tool.setuptools.package-data]
+"sudoku_solver.pyside" = ["*.qss"]
