@@ -7,7 +7,7 @@ name = "Sudoku-Solver"
 version = "0.1.0"
 description = "A lightweight program to solve a sudoku puzzle."
 dependencies = [
-    "PySide6",
+    "PySide6-Essentials",
 ]
 license = "MIT"
 license-files = ["LICENSE"]
